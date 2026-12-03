@@ -1,0 +1,5 @@
+name = input('what is your name?: ')
+bYear = input('what year were you born?: ')
+hTeam = input('what is your favorite hockey team?: ')
+age2027 = (2027-(int(bYear)))
+print(f"{name} ,you'll turn {age2027} in 2027 and you still root for the {hTeam}")
