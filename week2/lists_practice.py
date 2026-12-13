@@ -10,3 +10,4 @@ def count_long(words, min_len):
 print(count_long(["hi", "hockey", "puck", "goalie"], 5))   # 2
 print(count_long([], 3))                                   # 0
 print(count_long(["shoot"], 5))   # should be 1
+
